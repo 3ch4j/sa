@@ -28,9 +28,5 @@ sa ui             open the management web UI
 
 | File | Contents |
 |---|---|
-| [docs/decisions.md](docs/decisions.md) | Decisions made and why |
-| [docs/threat-model.md](docs/threat-model.md) | What is defended against, and what is not |
-| [docs/exits.md](docs/exits.md) | Every exit point and how each is checked |
-| [docs/architecture.md](docs/architecture.md) | Components and flow |
-| [docs/stack.md](docs/stack.md) | Detailed tech stack: what each part uses and why |
-| [docs/roadmap.md](docs/roadmap.md) | First version v0.1 (steps, done criteria) and what comes later |
+| [docs/design.md](docs/design.md) | Threat model, exits, architecture, tech stack |
+| [docs/plan.md](docs/plan.md) | Roadmap and decisions |
